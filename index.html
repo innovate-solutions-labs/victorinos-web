@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es-EC">
+<head>
+<meta charset="utf-8">
+<title>Victorinos Bazaar</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Porta títulos, portafotos, agendas, carpetas, porta menús y porta cuentas en cuerina, grabados con tu nombre o logo. Por unidad, por docena y por mayor, con envío a todo el Ecuador.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Victorinos Bazaar: diseña el tuyo y míralo en 3D">
+<meta property="og:description" content="Porta títulos, agendas, carpetas y porta menús en cuerina, personalizados con tu nombre o logo.">
+<meta property="og:image" content="https://victorinos.innovatesolutionsmkt.com/img/compartir.jpg">
+<meta name="theme-color" content="#01362e">
+<link rel="icon" href="img/sello.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Great+Vibes&family=Hanken+Grotesk:wght@400;500;600;700&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#productos">Ir a los productos</a>
+
+<header class="barra">
+  <a class="marca" href="#inicio" aria-label="Victorinos Bazaar, inicio"><img src="img/sello.png" width="52" height="52" alt=""><img class="letras" src="img/victorinos.png" alt="Victorinos"></a>
+  <nav aria-label="Principal"><a href="#disena">Diseña<span class="solo-ancho">&nbsp;el tuyo</span></a><a href="#productos">Productos</a><a class="solo-ancho" href="#por-mayor">Por mayor</a><a href="#trabajos">Trabajos</a><a href="#contacto">Contacto</a></nav>
+  <button class="boton oro" type="button" data-pedir>Pedir por WhatsApp</button>
+</header>
+
+<main id="inicio">
+  <div id="vista-inicio">
+    <section class="tapa" id="tapa" data-color="Verde" data-acabado="Dorado">
+      <div class="costura" aria-hidden="true"></div>
+      <div class="tapa-texto">
+        <h1>Porta títulos, agendas y carpetas con tu nombre o tu logo grabado</h1>
+        <p>También portafotos, y porta menús y porta cuentas para restaurantes. Los hacemos en cuerina, desde una sola unidad hasta pedidos por mayor, con envío a todo el Ecuador.</p>
+      </div>
+      <div class="grabado-caja"><output class="grabado" id="grabado" for="h-texto">Tu nombre aquí</output></div>
+      <form class="mesa" id="mesa">
+        <label class="campo-texto" for="h-texto">Escribe un nombre y míralo grabado
+          <input id="h-texto" type="text" maxlength="26" autocomplete="off" placeholder="Tu nombre aquí">
+        </label>
+        <fieldset id="h-colores"><legend>Color de la tapa</legend></fieldset>
+        <fieldset id="h-acabados" class="acabados"><legend>Grabado</legend></fieldset>
+        <button class="boton oro" type="submit">Diseñarlo en 3D</button>
+      </form>
+    </section>
+
+    <section class="invita">
+      <a class="invita-foto" href="#disena" tabindex="-1"><img src="img/diseno-3d.jpg" width="1000" height="1000" alt="Porta títulos azul marino con birrete y texto dorado, visto en el diseñador 3D" loading="lazy"></a>
+      <div>
+        <h2>100% personalizable, y lo ves antes de pedirlo</h2>
+        <p class="bajada">Elige color, material, costura y tipo de grabado. Escribe tu texto, sube tu logo y gira la pieza en 3D. Cuando te guste, nos mandas el diseño por WhatsApp.</p>
+        <h3>¿Para qué lo necesitas?</h3>
+        <div class="ideas"><a href="#disena/idea-graduacion">Graduación</a><a href="#disena/idea-restaurante">Restaurante</a><a href="#disena/idea-empresa">Empresa</a><a href="#disena/idea-regalo">Regalo</a></div>
+      </div>
+    </section>
+
+    <section class="productos" id="productos">
+      <h2>Lo que fabricamos</h2>
+      <p class="bajada">Todo se personaliza con nombre, logo o escudo. El precio depende de la cantidad: llena el pedido y te cotizamos por WhatsApp.</p>
+      <div class="rejilla" id="rejilla"></div>
+    </section>
+
+    <section class="mayor" id="por-mayor">
+      <img src="img/menu-portofino-lote.jpg" alt="Lote de porta menús color camel grabados para el restaurante Portofino" loading="lazy">
+      <div>
+        <h2>Llévalo por unidad, por docena o por mayor</h2>
+        <ul id="cantidades"></ul>
+      </div>
+    </section>
+
+    <section class="trabajos" id="trabajos">
+      <div class="fila-titulo">
+        <h2>Trabajos que ya hicimos</h2>
+        <div class="flechas"><button type="button" id="t-antes" aria-label="Trabajo anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="t-despues" aria-label="Trabajo siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+      </div>
+      <div class="carril" id="carril" tabindex="0" aria-label="Galería de trabajos"></div>
+    </section>
+
+    <section class="pasos">
+      <h2>Cómo se hace tu pedido</h2>
+      <ol>
+        <li><h3>Diseñas el tuyo</h3><p>Eliges producto, color, grabado y cantidad, y lo ves en 3D. Se abre WhatsApp con todo escrito.</p></li>
+        <li><h3>Confirmamos contigo</h3><p>Nos envías tu logo por el chat y acordamos precio, diseño, pago y envío.</p></li>
+        <li><h3>Grabamos y enviamos</h3><p>Personalizamos tu pedido y lo despachamos a cualquier ciudad del Ecuador.</p></li>
+      </ol>
+      <button class="boton oro" type="button" data-pedir>Pedir por WhatsApp</button>
+    </section>
+  </div>
+
+  <div id="vista-producto" hidden></div>
+  <div id="vista-disenador" hidden></div>
+  <section class="visita" id="contacto">
+    <div>
+      <h2>Visítanos en Guayaquil</h2>
+      <dl>
+        <div><dt>Dirección</dt><dd>Sauces 8, 7mo Callejón 19 NE, Guayaquil</dd></div>
+        <div><dt>Horario</dt><dd>Lunes a jueves, de 9:00 a 14:00 y de 16:00 a 19:00<br>Viernes, de 9:00 a 14:00 y de 15:00 a 19:00</dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/593985424144" target="_blank" rel="noopener">098 542 4144</a></dd></div>
+        <div id="fila-correo" hidden><dt>Correo</dt><dd><a id="ver-correo"></a></dd></div>
+      </dl>
+      <div class="redes">
+        <a href="https://www.facebook.com/bazaarvictorinos" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3h-2.5A4.5 4.5 0 0 0 10 7.500V10H7v4h3v7h4v-7h3l1-4h-4V7.500a.8.8 0 0 1 .8-.8H17z"/></svg>Facebook</a>
+        <a href="https://www.instagram.com/bazarvictorinos.ec" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.200"/><path d="M17.300 6.700h.01"/></svg>Instagram</a>
+      </div>
+    </div>
+    <form class="contacto-form" id="c-form" novalidate>
+      <h3>Escríbenos</h3>
+      <label for="c-nombre">Tu nombre<input id="c-nombre" type="text" autocomplete="name"><small class="error" id="e-c-nombre"></small></label>
+      <label for="c-telefono">Tu teléfono (opcional)<input id="c-telefono" type="tel" autocomplete="tel"></label>
+      <label class="ancho" for="c-motivo">¿Sobre qué nos escribes?<select id="c-motivo"><option>Quiero una cotización</option><option>Compra por mayor</option><option>Consulta sobre un pedido</option><option>Otra consulta</option></select></label>
+      <label class="ancho" for="c-mensaje">Tu mensaje<textarea id="c-mensaje" rows="4"></textarea><small class="error" id="e-c-mensaje"></small></label>
+      <div class="ancho c-botones"><button class="boton wa" type="submit">Enviar por WhatsApp</button><button class="boton borde" type="button" id="c-correo" hidden>Enviar por correo</button></div>
+      <p class="ancho ayuda" id="c-aviso" role="status">Se abre WhatsApp con tu mensaje escrito. Solo falta que presiones enviar.</p>
+    </form>
+    <div class="mapa"><iframe src="https://www.google.com/maps?cid=10820957790168199577&amp;hl=es&amp;z=16&amp;output=embed" title="Mapa de Bazaar Victorinos en Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+  </section>
+</main>
+
+<footer>
+  <img src="img/logo.png" width="300" alt="Victorinos Bazaar, fabricación y tienda de productos personalizados" loading="lazy">
+  <div><h2>Contacto</h2><p><a href="https://wa.me/593985424144" target="_blank" rel="noopener"><span>WhatsApp <span class="junto">098 542 4144</span></span></a></p><p><a href="https://www.google.com/maps?cid=10820957790168199577" target="_blank" rel="noopener">Sauces 8, Guayaquil</a></p><p>Envíos a todo el país</p></div>
+  <div><h2>Síguenos</h2><p><a href="https://www.facebook.com/bazaarvictorinos" target="_blank" rel="noopener">Facebook</a></p><p><a href="https://www.instagram.com/bazarvictorinos.ec" target="_blank" rel="noopener">Instagram</a></p></div>
+  <div><h2>Productos</h2><p id="pie-productos"></p></div>
+  <p class="credito">Sitio creado por Innovate Solutions MKT</p>
+</footer>
+
+<dialog id="pedido" aria-labelledby="p-titulo">
+  <form id="p-form" novalidate>
+    <div class="p-cabeza"><h2 id="p-titulo">Tu pedido</h2><button type="button" id="p-cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="p-cuerpo">
+      <div class="ancho p-diseno" id="p-diseno" hidden><h3>Tu diseño</h3><dl id="p-resumen"></dl><button type="button" class="enlace" id="p-editar">Cambiar algo</button></div>
+      <label data-suelto class="ancho" for="p-producto">Producto<select id="p-producto"></select></label>
+      <fieldset data-suelto class="ancho modos"><legend>¿Cómo lo quieres comprar?</legend>
+        <label><input type="radio" name="modo" id="p-unidad" value="Por unidad" checked><span>Por unidad</span></label>
+        <label><input type="radio" name="modo" id="p-docena" value="Por docena"><span>Por docena</span></label>
+        <label><input type="radio" name="modo" id="p-mayor" value="Por mayor"><span>Por mayor</span></label>
+      </fieldset>
+      <label data-suelto for="p-cantidad"><span id="p-cantidad-txt">¿Cuántas unidades?</span><input id="p-cantidad" type="number" inputmode="numeric" min="1" value="1"><small class="error" id="e-cantidad"></small></label>
+      <label data-suelto for="p-variante"><span id="p-variante-txt">Tamaño</span><select id="p-variante"></select></label>
+      <label data-suelto for="p-color">Color<select id="p-color"></select></label>
+      <label data-suelto for="p-acabado">Grabado<select id="p-acabado"><option>Dorado</option><option>Plateado o blanco</option><option>En relieve, sin color</option><option>A todo color</option><option>Aún no sé</option><option>Sin grabado</option></select></label>
+      <label data-suelto class="ancho" for="p-texto">¿Qué grabamos?<input id="p-texto" type="text" maxlength="120" placeholder="Nombre, frase o institución"></label>
+      <label data-suelto class="ancho marca-logo" for="p-logo"><input id="p-logo" type="checkbox"><span>Tengo un logo y lo envío por WhatsApp</span></label>
+      <label for="p-nombre">Tu nombre<input id="p-nombre" type="text" autocomplete="name"><small class="error" id="e-nombre"></small></label>
+      <label for="p-ciudad">Ciudad de entrega<input id="p-ciudad" type="text" autocomplete="address-level2"><small class="error" id="e-ciudad"></small></label>
+      <label for="p-negocio">Negocio o institución (opcional)<input id="p-negocio" type="text" autocomplete="organization"></label>
+      <label for="p-fecha">¿Para cuándo? (opcional)<input id="p-fecha" type="date"></label>
+      <label class="ancho" for="p-nota">Algo más que debamos saber (opcional)<textarea id="p-nota" rows="2"></textarea></label>
+    </div>
+    <div class="p-pie">
+      <a class="boton wa" id="p-enviar" target="_blank" rel="noopener" href="https://wa.me/593985424144">Abrir WhatsApp con mi pedido</a>
+      <p id="p-aviso" role="status">Se abre WhatsApp con el pedido escrito. Solo falta que presiones enviar.</p>
+    </div>
+  </form>
+</dialog>
+
+<script src="sitio.js"></script>
+</body>
+</html>
